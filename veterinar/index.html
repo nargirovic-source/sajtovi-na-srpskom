@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Veterinarska ambulanta Repić | Veterinar za pse i mačke, Beograd</title>
+  <meta name="description" content="Veterinarska ambulanta Repić u Beogradu. Pregledi, vakcine, čipovanje, hirurgija i hitni slučajevi za pse, mačke i male ljubimce.">
+  <meta name="theme-color" content="#1E5245">
+  <meta property="og:title" content="Veterinarska ambulanta Repić | Beograd">
+  <meta property="og:description" content="Pregled bez stresa za psa i mačku. Pozovite i zakažite.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="slike/hero-pregled.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..800,100&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  ===== ŠABLON: VETERINAR =====
+  Pre slanja klijentu zameniti (pretraži "ZAMENITI"):
+  - Ime: "Repić" / "Veterinarska ambulanta Repić"
+  - Telefon: 011 000 0000 / tel:+381110000000, Viber +381600000000
+  - Opština, adresa, orijentir ("pored..."), mapa (q=Beograd)
+  - Radno vreme, Google ocena i broj recenzija (iz Beograd_pozivi.xlsx)
+  - Imena veterinara, odgovori u FAQ (cena pregleda, kućne posete...)
+  Slike u slike/ su privremene (Wikimedia Commons, autori u futeru).
+  Zameniti ih slikama ambulante ili AI slikama iz slike/PROMPTOVI.md.
+-->
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="paw">
+      <ellipse cx="15" cy="25" rx="6" ry="8" transform="rotate(-20 15 25)"/>
+      <ellipse cx="26" cy="14" rx="6" ry="8.5"/>
+      <ellipse cx="38" cy="14" rx="6" ry="8.5"/>
+      <ellipse cx="49" cy="25" rx="6" ry="8" transform="rotate(20 49 25)"/>
+      <path d="M32 30c-9 0-17 9-17 17 0 6 5 9 10 8 3-1 5-2 7-2s4 1 7 2c5 1 10-2 10-8 0-8-8-17-17-17z"/>
+    </g>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l10 18H2zM12 10v5M12 18v.01"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h13M13 6l6 6-6 6"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Preskoči na sadržaj</a>
+
+<!-- Traka za hitne slučajeve -->
+<div class="sos">
+  <div class="wrap sos__in">
+    <span><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg> Ljubimcu je loše?</span>
+    <a href="tel:+381110000000">Pozovite odmah: <strong>011 000 0000</strong></a>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap header__in">
+    <a class="logo" href="#top" aria-label="Veterinarska ambulanta Repić, početak">
+      <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="20" fill="#1E5245"/>
+        <use href="#paw" transform="translate(10 10) scale(.69)" fill="#F4B740"/>
+      </svg>
+      <span class="logo__text"><strong>Repić</strong><small>veterinarska ambulanta</small></span>
+    </a>
+    <nav class="nav" aria-label="Glavni meni">
+      <a href="#ljubimci">Ljubimci</a>
+      <a href="#hitno">Hitno</a>
+      <a href="#prva-poseta">Prva poseta</a>
+      <a href="#tim">Tim</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="btn btn--sm" href="tel:+381110000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Zakažite</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <img src="slike/hero-pregled.jpg" srcset="slike/hero-pregled-960.jpg 960w, slike/hero-pregled.jpg 1280w" sizes="(max-width: 1000px) 100vw, 50vw" width="1280" height="854" alt="Veterinarka stetoskopom pregleda belog maltezera" fetchpriority="high">
+      <svg class="sticker" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="ring" d="M100 100m-72 0a72 72 0 1 1 144 0a72 72 0 1 1-144 0"/></defs>
+        <circle cx="100" cy="100" r="100" fill="#F4B740"/>
+        <g class="sticker__ring"><text><textPath href="#ring" textLength="438">PSI · MAČKE · ZEČEVI · PTICE · HRČCI ·</textPath></text></g>
+        <use href="#paw" transform="translate(72 72) scale(.88)" fill="#14302A"/>
+      </svg>
+    </div>
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <p class="kicker">Veterinarska ambulanta · Beograd</p>
+        <h1>Pregled <span class="swash">bez stresa</span> za psa i&nbsp;mačku.</h1>
+        <p class="lead">Pregledi, vakcine, hirurgija i hitni slučajevi. Polako, nežno i uz poslasticu.</p>
+        <div class="hero__actions">
+          <a class="btn btn--lg" href="tel:+381110000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Zakažite: 011 000 0000</span></a>
+          <a class="btn btn--lg btn--sos-line" href="#hitno"><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg><span>Da li je hitno?</span></a>
+        </div>
+      </div>
+    </div>
+    <!-- ZAMENITI: ocena, radno vreme -->
+    <div class="wrap">
+      <ul class="strip">
+        <li><strong><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg>4,9</strong><span>Google, 300+ recenzija vlasnika</span></li>
+        <li><strong>Pon – Sub</strong><span>Radno vreme do 20h</span></li>
+        <li><strong>Hitno</strong><span>I nedeljom, telefonom</span></li>
+        <li><strong>Cena</strong><span>Uvek pre početka lečenja</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== LJUBIMCI (tabovi) ===== -->
+  <section class="section" id="ljubimci">
+    <div class="wrap">
+      <div class="head">
+        <h2>Koga vodite kod nas?</h2>
+        <p class="sub">Izaberite ljubimca i pogledajte šta za njega radimo.</p>
+      </div>
+
+      <div class="pets">
+        <input type="radio" name="pet" id="pet-pas" checked>
+        <input type="radio" name="pet" id="pet-macka">
+        <input type="radio" name="pet" id="pet-mali">
+        <div class="pets__tabs" role="group" aria-label="Izbor ljubimca">
+          <label for="pet-pas">Pas</label>
+          <label for="pet-macka">Mačka</label>
+          <label for="pet-mali">Mali ljubimci</label>
+        </div>
+
+        <div class="pets__panel pets__panel--pas">
+          <figure class="pets__photo"><img src="slike/pas.jpg" width="960" height="1280" alt="Veterinarka otoskopom pregleda uvo belog psa" loading="lazy"></figure>
+          <div>
+            <h3>Za vašeg psa</h3>
+            <ol class="nlist">
+              <li>Vakcine i obavezna vakcina protiv besnila</li>
+              <li>Čipovanje i pasoš za putovanja</li>
+              <li>Godišnji pregled i analize krvi</li>
+              <li>Sterilizacija i kastracija</li>
+              <li>Uši, koža, zubi i paraziti</li>
+            </ol>
+            <a class="btn" href="tel:+381110000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Zakažite pregled za psa</span></a>
+          </div>
+        </div>
+
+        <div class="pets__panel pets__panel--macka">
+          <figure class="pets__photo"><img src="slike/macka.jpg" width="960" height="1280" alt="Mačka dobija poslasticu tokom pregleda" loading="lazy"></figure>
+          <div>
+            <h3>Za vašu mačku</h3>
+            <ol class="nlist">
+              <li>Pregled u miru, bez žurbe i otimanja</li>
+              <li>Vakcine, čipovanje i pasoš</li>
+              <li>Sterilizacija mačaka i mačora</li>
+              <li>Bubrezi, štitna žlezda i analize</li>
+              <li>Zubi i čišćenje kamenca</li>
+            </ol>
+            <a class="btn" href="tel:+381110000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Zakažite pregled za mačku</span></a>
+          </div>
+        </div>
+
+        <div class="pets__panel pets__panel--mali">
+          <div class="pets__art" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><use href="#paw"/></svg>
+            <p>Zec<br>Zamorac<br>Hrčak<br>Ptice</p>
+          </div>
+          <div>
+            <h3>Za male ljubimce</h3>
+            <ol class="nlist">
+              <li>Pregled i saveti o ishrani</li>
+              <li>Skraćivanje kandži i zuba</li>
+              <li>Vakcine za zečeve</li>
+              <li>Koža, perje i paraziti</li>
+            </ol>
+            <a class="btn" href="tel:+381110000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Pozovite i pitajte</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HITNO ===== -->
+  <section class="section section--deep" id="hitno">
+    <div class="wrap hitno">
+      <div class="hitno__intro">
+        <p class="kicker kicker--sos"><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg> Hitni slučajevi</p>
+        <h2>Kada je hitno?</h2>
+        <p class="sub sub--light">Ako primetite bilo šta od ovoga, ne čekajte jutro. Pozovite odmah.</p>
+        <a class="btn btn--lg btn--sos" href="tel:+381110000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Hitno: 011 000 0000</span></a>
+      </div>
+      <div>
+        <ul class="signs">
+          <li>Teško diše ili dahće u miru</li>
+          <li>Povraća ili ima proliv duže od jednog dana</li>
+          <li>Ne jede i ne pije</li>
+          <li>Pojeo je čokoladu, lek ili otrov</li>
+          <li>Povreda, krvarenje ili hramanje</li>
+          <li>Naduven i tvrd stomak</li>
+        </ul>
+        <div class="todo">
+          <h3>Šta da uradite odmah</h3>
+          <ol>
+            <li>Pozovite nas i opišite šta se desilo.</li>
+            <li>Ne dajte mu lekove za ljude.</li>
+            <li>Ako je nešto pojeo, ponesite ambalažu.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRVA POSETA ===== -->
+  <section class="section section--paper" id="prva-poseta">
+    <div class="wrap">
+      <div class="visit">
+        <div>
+          <h2>Prvi pregled? Ponesite ovo.</h2>
+          <ol class="bring">
+            <li><span>01</span>Pasoš ili knjižicu ljubimca</li>
+            <li><span>02</span>Stare nalaze i spisak lekova</li>
+            <li><span>03</span>Mačku u transporteru, psa na povocu</li>
+            <li><span>04</span>Omiljenu poslasticu, za lakši pregled</li>
+          </ol>
+        </div>
+        <figure class="visit__photo">
+          <img src="slike/mace.jpg" width="960" height="1280" alt="Mače na peškiru na stolu za pregled" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="vacc">
+        <h3>Okvirni plan vakcinacije za štene i mače</h3>
+        <ol class="timeline">
+          <li><strong>6 – 8 nedelja</strong><span>Prva vakcina i pregled</span></li>
+          <li><strong>10 – 12 nedelja</strong><span>Druga vakcina</span></li>
+          <li><strong>3 meseca</strong><span>Besnilo i čip (za pse obavezno)</span></li>
+          <li><strong>Zatim</strong><span>Jednom godišnje, uz pregled</span></li>
+        </ol>
+        <p class="note">Tačan plan dobijate na prvom pregledu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TIM ===== -->
+  <section class="section" id="tim">
+    <div class="wrap">
+      <div class="head">
+        <h2>Isti veterinar, od prve vakcine do starosti.</h2>
+      </div>
+      <div class="team">
+        <!-- ZAMENITI: prava imena i fotografije veterinara -->
+        <article class="vet">
+          <div class="vet__photo" aria-hidden="true">M</div>
+          <h3>dr Marko</h3>
+          <p class="vet__role">Doktor veterinarske medicine</p>
+          <p>Smiren pristup, čak i sa najplašljivijim psima.</p>
+        </article>
+        <article class="vet">
+          <div class="vet__photo vet__photo--sun" aria-hidden="true">J</div>
+          <h3>dr Jelena</h3>
+          <p class="vet__role">Doktor veterinarske medicine</p>
+          <p>Mačke su njena posebna ljubav. Pregled bez otimanja.</p>
+        </article>
+        <ul class="promise">
+          <li><strong>Cena unapred</strong>Znate cenu pre nego što počnemo.</li>
+          <li><strong>Objasnimo sve</strong>Jasno, bez stručnih reči.</li>
+          <li><strong>Uvek na vezi</strong>Pitanje posle pregleda? Pozovite.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <div class="wrap cta__in">
+      <h2>Zakažite pregled danas.</h2>
+      <div class="cta__actions">
+        <a class="btn btn--lg btn--dark" href="tel:+381110000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>011 000 0000</span></a>
+        <!-- ZAMENITI: Viber broj -->
+        <a class="btn btn--lg btn--dark-line" href="viber://chat?number=%2B381600000000"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg><span>Pišite na Viber</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PITANJA ===== -->
+  <section class="section" id="pitanja">
+    <div class="wrap faq-wrap">
+      <div>
+        <h2>Pitanja vlasnika.</h2>
+        <p class="sub">Niste našli odgovor? Pozovite, rado ćemo pomoći.</p>
+      </div>
+      <!-- ZAMENITI: odgovore prilagoditi ambulanti -->
+      <div class="faq">
+        <details open><summary>Da li moram da zakažem termin?</summary><p>Preporučujemo. Tako vaš ljubimac ne čeka u čekaonici sa drugim životinjama. Hitne slučajeve primamo odmah.</p></details>
+        <details><summary>Koliko košta pregled?</summary><p>Cenu pregleda kažemo telefonom. Za lečenje cenu dobijate pre nego što počnemo.</p></details>
+        <details><summary>Šta ako je hitno, a vi ne radite?</summary><p>Pozovite nas. Ako ne možemo da primimo ljubimca, uputićemo vas na najbližu dežurnu ambulantu.</p></details>
+        <details><summary>Da li dolazite na kućnu adresu?</summary><p>Za stare i teško pokretne ljubimce dogovaramo kućnu posetu. Pozovite da se dogovorimo.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KONTAKT ===== -->
+  <section class="section section--paper" id="kontakt">
+    <div class="wrap contact">
+      <div>
+        <h2>Lako nas je naći.</h2>
+        <!-- ZAMENITI: adresa, orijentir, radno vreme -->
+        <dl class="facts">
+          <div><dt>Telefon</dt><dd><a href="tel:+381110000000">011 000 0000</a></dd></div>
+          <div><dt>Adresa</dt><dd>Ulica i broj, Beograd<br><span class="muted">Pored pošte, parking ispred ambulante</span><br><a class="link-arrow" href="https://www.google.com/maps/dir/?api=1&amp;destination=Beograd" target="_blank" rel="noopener">Kako do nas</a></dd></div>
+          <div><dt>Radno vreme</dt><dd>Ponedeljak – petak: 08 – 20h<br>Subota: 09 – 15h<br>Nedelja: hitni slučajevi telefonom</dd></div>
+        </dl>
+        <a class="btn btn--lg" href="tel:+381110000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Pozovite i zakažite</span></a>
+      </div>
+      <div class="contact__map">
+        <iframe title="Mapa: Veterinarska ambulanta Repić" src="https://www.google.com/maps?q=Beograd&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <a class="logo logo--light" href="#top" aria-label="Veterinarska ambulanta Repić, na vrh">
+      <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="20" fill="#F4B740"/>
+        <use href="#paw" transform="translate(10 10) scale(.69)" fill="#14302A"/>
+      </svg>
+      <span class="logo__text"><strong>Repić</strong><small>veterinarska ambulanta</small></span>
+    </a>
+    <p>© 2026 Veterinarska ambulanta Repić · Beograd</p>
+    <p class="credits">Fotografije: Nenad Stojković (CC BY 2.0), Veterinarian Pet Alliance (CC BY 4.0), Wikimedia Commons</p>
+  </div>
+</footer>
+
+<nav class="callbar" aria-label="Brzi poziv">
+  <a class="callbar__main" href="tel:+381110000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Zakažite pregled</span></a>
+  <a class="callbar__sos" href="#hitno"><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg><span>Hitno</span></a>
+</nav>
+
+</body>
+</html>
